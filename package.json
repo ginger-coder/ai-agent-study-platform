@@ -1,0 +1,28 @@
+{
+  "name": "ai-learning-assistant-agent-platform",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "corepack pnpm --parallel --filter @agent-lab/web --filter @agent-lab/api dev",
+    "build": "corepack pnpm --parallel -r build",
+    "lint": "corepack pnpm --parallel -r lint",
+    "typecheck": "corepack pnpm --parallel -r typecheck",
+    "turbo:dev": "turbo dev",
+    "turbo:build": "turbo build",
+    "turbo:lint": "turbo lint",
+    "turbo:typecheck": "turbo typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,css,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,css,yml,yaml}\""
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@eslint/js": "^9.26.0",
+    "eslint": "^9.26.0",
+    "eslint-config-prettier": "^10.1.2",
+    "prettier": "^3.5.3",
+    "turbo": "^2.5.2",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.32.0"
+  }
+}
